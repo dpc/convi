@@ -1,11 +1,12 @@
 #![doc = include_str!("../README.md")]
+#![no_std]
 
 /// Like [`From`], but for extra infallible conversions
 ///
 /// Depending on some cargo features being enabled on this
 /// crate (like minimum target pointer width), this
 /// enables extra available conversions for types
-/// implementing [`std::convert::From`]
+/// implementing [`core::convert::From`]
 pub trait CastFrom<I> {
     fn cast_from(other: I) -> Self;
 }
@@ -52,7 +53,7 @@ pub trait ExpectFrom<I> {
 impl<F, T> ExpectFrom<F> for T
 where
     T: TryFrom<F>,
-    <T as TryFrom<F>>::Error: std::fmt::Debug,
+    <T as TryFrom<F>>::Error: core::fmt::Debug,
 {
     fn expect_from(other: F) -> Self {
         Self::try_from(other).expect("data conversion invariant")
