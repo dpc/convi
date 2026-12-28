@@ -42,3 +42,7 @@ fn main() {
 
 
 Zero dependencies, small code, [review it yourself](https://github.com/dpc/convi/blob/master/src/lib.rs).
+
+## AI usage disclosure
+
+[I use LLMs when working on my projects.](https://dpc.pw/posts/he-went-to-the-slop-side/)
