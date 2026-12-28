@@ -2,6 +2,7 @@
 
 
 Tired of the pain of casting `usize` and other types in Rust safely? This crate is here to help.
+Works out of the box in both `std` and `no_std` projects, with no allocator required.
 
 By enabling cargo features on this crate like this:
 
